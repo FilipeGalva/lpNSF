@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Diagnóstico de Negócios para Nutricionistas | Nutrição Sem Fronteiras</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Diagnóstico de Negócios 1:1 para nutricionistas que já atendem com frequência, faturam a partir de um certo patamar e sentem o consultório travado."
+  />
+  <meta property="og:title" content="Diagnóstico de Negócios para Nutricionistas" />
+  <meta
+    property="og:description"
+    content="Diagnóstico de Negócios 1:1 para nutricionistas que trabalham muito e sentem pouco retorno de negócio. Primeiro passo da jornada com a Escola de Negócios Nutrição Sem Fronteiras."
+  />
+  <!-- <meta property="og:image" content="URL_DA_IMAGEM_AQUI" /> -->
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --bg-alt: #ffffff;
+      --primary: #1c6f5c;
+      --primary-dark: #145345;
+      --text-main: #222222;
+      --text-muted: #666666;
+      --border: #e0e0e0;
+      --radius: 10px;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header,
+    main,
+    footer {
+      width: 100%;
+    }
+
+    .page-wrapper {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .section {
+      padding: 32px 0;
+    }
+
+    .section--alt {
+      background-color: var(--bg-alt);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      margin: 16px 0;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background-color: #e8f5f1;
+      color: var(--primary-dark);
+      padding: 4px 8px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .layout-two-cols {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    @media (max-width: 768px) {
+      .layout-two-cols {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .section--alt {
+        padding: 20px 16px;
+      }
+    }
+
+    .bullet-list {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+    }
+
+    .bullet-list li {
+      margin-bottom: 6px;
+      padding-left: 18px;
+      position: relative;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .bullet-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+    }
+
+    .bullet-list--check li::before {
+      content: "✓";
+      font-size: 0.8rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .card {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background-color: #ffffff;
+      padding: 16px;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.15s ease-in-out, transform 0.05s ease-in-out;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .tagline {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .split-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .step-number {
+      display: inline-flex;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      align-items: center;
+      justify-content: center;
+      background-color: #e8f5f1;
+      color: var(--primary-dark);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .journey {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .journey-step {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 12px;
+      background-color: #ffffff;
+    }
+
+    .journey-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    details {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      background-color: #ffffff;
+    }
+
+    details + details {
+      margin-top: 8px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+      padding: 16px 0 24px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Dobra 1 – HERO -->
+  <header class="section">
+    <div class="page-wrapper">
+      <div class="layout-two-cols">
+        <div>
+          <span class="badge">Diagnóstico de Negócios 1:1</span>
+          <h1>Muito trabalho no consultório e pouco retorno no negócio?</h1>
+          <p class="lead">
+            O Diagnóstico de Negócios da Nutrição Sem Fronteiras é uma conversa 1:1, por vídeo, para mostrar onde o modelo do
+            seu consultório está travando e quais ajustes podem destravar o crescimento.
+          </p>
+          <ul class="bullet-list bullet-list--check">
+            <li>Para nutricionistas que já atendem com frequência.</li>
+            <li>Faturam a partir de um patamar mínimo mensal, mas sentem descompasso entre esforço e resultado.</li>
+            <li>Querem organizar o consultório como negócio, não só atender mais.</li>
+          </ul>
+          <div class="btn-row">
+            <a href="#formulario" class="btn-primary">Pedir diagnóstico</a>
+            <span class="tagline">Diagnóstico gratuito, sob aprovação de perfil e agenda.</span>
+          </div>
+          <p class="tagline">
+            Da Escola de Negócios <strong>Nutrição Sem Fronteiras</strong>, focada exclusivamente em nutricionistas.
+          </p>
+        </div>
+        <div>
+          <div class="section--alt">
+            <h3>Em 45 minutos, o que você ganha:</h3>
+            <ul class="bullet-list">
+              <li>Leitura externa do seu consultório como negócio.</li>
+              <li>Mapeamento dos principais gargalos do seu modelo e da sua rotina.</li>
+              <li>Prioridades claras para os próximos meses.</li>
+            </ul>
+            <p class="muted" style="margin-top: 12px;">
+              Sem promessas clínicas ou de faturamento rápido. Foco em clareza e estrutura de decisão.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Dobra 2 – O que é o diagnóstico -->
+    <section class="section">
+      <div class="page-wrapper section--alt">
+        <h2>O que é, na prática, o Diagnóstico de Negócios</h2>
+        <p>
+          O Diagnóstico de Negócios é uma reunião individual, por chamada de vídeo, com cerca de 45 minutos.
+          Nessa conversa, um especialista da Nutrição Sem Fronteiras analisa o seu consultório como negócio.
+        </p>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-title">Durante a conversa, o time vai:</div>
+            <ul class="bullet-list">
+              <li>Entender seu modelo atual de atendimento (consultas, pacotes, programas).</li>
+              <li>Ouvir como funciona hoje sua agenda, rotina e capacidade de atendimento.</li>
+              <li>Mapear ofertas, precificação e forma como você apresenta seu trabalho.</li>
+              <li>Identificar gargalos que limitam faturamento, previsibilidade e organização.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Ao final do diagnóstico, você sai com:</div>
+            <ul class="bullet-list">
+              <li>Leitura externa do seu consultório como negócio.</li>
+              <li>Lista curta dos principais gargalos do modelo e da rotina.</li>
+              <li>Prioridades claras para os próximos meses.</li>
+              <li>Visão se faz sentido (ou não) seguir para uma jornada estruturada com a Escola.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 16px;">
+          <div class="card-title">Não é uma call de vendas disfarçada</div>
+          <p class="muted">
+            O foco do diagnóstico é clareza e direção. Se, ao final da conversa, houver encaixe de perfil e momento,
+            o time apresenta os caminhos possíveis dentro da Nutrição Sem Fronteiras. Se não houver encaixe, você já sai
+            com um retrato mais organizado do seu cenário atual.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dobra 3 – Quem é a NSF e tese -->
+    <section class="section">
+      <div class="page-wrapper">
+        <div class="layout-two-cols">
+          <div>
+            <h2>Quem está por trás deste diagnóstico</h2>
+            <p>
+              A <strong>Nutrição Sem Fronteiras</strong> é uma Escola de Negócios feita exclusivamente para nutricionistas.
+              O foco é ajudar nutris que já atendem a organizar o consultório como empresa, com mais previsibilidade,
+              estrutura e equilíbrio.
+            </p>
+            <p>
+              Mais de <strong>1600 nutricionistas</strong> já passaram pelos programas e diagnósticos da escola,
+              com impacto em dezenas de milhares de pacientes. Isso permite ver padrões que se repetem em consultórios de vários perfis.
+            </p>
+
+            <h3>Quando o problema não é você, é o modelo</h3>
+            <p>Nos casos que a equipe acompanha, o que mais trava o crescimento costuma ser:</p>
+            <ul class="bullet-list">
+              <li>Modelo de consultas avulsas, que depende sempre de mais hora na agenda.</li>
+              <li>Rotina baseada em improviso, sem processos e sem visão de capacidade real.</li>
+              <li>Falta de método para estruturar ofertas, precificação e funil de atendimento.</li>
+            </ul>
+            <p>
+              Na maior parte das vezes, não é a sua capacidade técnica que impede o consultório de evoluir.
+              É o modelo de negócio que não sustenta o próximo nível.
+            </p>
+          </div>
+          <div>
+            <div class="section--alt">
+              <h3>Um convite para olhar o consultório como negócio</h3>
+              <p class="muted">
+                O Diagnóstico de Negócios usa a mesma lente da Escola: menos dica solta de marketing
+                e mais leitura de modelo, operação e previsibilidade.
+              </p>
+              <div style="background:#000;border-radius:8px;aspect-ratio:16/9;margin-top:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.9rem;">
+                Vídeo teaser (30–45s) – embed aqui
+              </div>
+              <p class="muted" style="margin-top:8px;">
+                Vídeo curto explicando a visão da Nutrição Sem Fronteiras sobre negócios de nutri e o papel do diagnóstico.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dobra 4 – Jornada e proposta de valor -->
+    <section class="section">
+      <div class="page-wrapper section--alt">
+        <h2>O Diagnóstico é o primeiro passo da jornada, não o fim</h2>
+        <p>
+          O objetivo não é fazer uma call pontual e encerrar o assunto. O Diagnóstico de Negócios é o passo em que você
+          entende por que o modelo atual trava e quais seriam os próximos movimentos.
+        </p>
+        <p>
+          A partir daí, se fizer sentido para as duas partes, a jornada pode seguir assim:
+        </p>
+        <div class="journey">
+          <div class="journey-step">
+            <div class="journey-label">Etapa 1</div>
+            <div class="card-title">Diagnóstico</div>
+            <p class="muted">
+              Clareza sobre gargalos e prioridades do consultório.
+            </p>
+          </div>
+          <div class="journey-step">
+            <div class="journey-label">Etapa 2</div>
+            <div class="card-title">Método Check-in e programas</div>
+            <p class="muted">
+              Estrutura para sair de atendimentos soltos e caminhar para um modelo contínuo, valorizado e mais previsível.
+            </p>
+          </div>
+          <div class="journey-step">
+            <div class="journey-label">Etapa 3</div>
+            <div class="card-title">Acompanhamento</div>
+            <p class="muted">
+              Ciclos de revisão e ajuste, dentro da realidade do seu consultório.
+            </p>
+          </div>
+        </div>
+        <p style="margin-top:16px;">
+          Se não fizer sentido seguir com a escola naquele momento, o diagnóstico já entrega uma base melhor para você decidir
+          o que fazer, com ou sem a Nutrição Sem Fronteiras.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dobra 5 – Para quem é / não é -->
+    <section class="section">
+      <div class="page-wrapper">
+        <h2>Para quem este Diagnóstico faz sentido (e para quem ainda não faz)</h2>
+        <div class="split-cols">
+          <div class="card">
+            <h3>Para quem é</h3>
+            <ul class="bullet-list bullet-list--check">
+              <li>Nutricionistas que já atendem com frequência, com ou sem lista de espera.</li>
+              <li>Faturam a partir de um patamar mínimo mensal (por exemplo, R$ 7 mil ou mais).</li>
+              <li>Sentem que trabalham muito e o consultório cresce menos do que poderia.</li>
+              <li>Estão dispostas a revisar modelo, rotina e forma de conduzir o negócio.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Para quem ainda não é</h3>
+            <ul class="bullet-list">
+              <li>Quem ainda não começou a atender ou está com poucos casos isolados.</li>
+              <li>Quem não tem fluxo mínimo de pacientes para analisar.</li>
+              <li>Quem busca apenas dicas rápidas de redes sociais ou mais engajamento.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top: 12px;">
+          Se não for o seu momento agora, está tudo bem. O diagnóstico existe para quem já tem consultório rodando
+          e precisa ajustar o modelo, não para qualquer estágio da carreira.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dobra 6 – Como funciona (fluxo) -->
+    <section class="section">
+      <div class="page-wrapper section--alt">
+        <h2>Como funciona o processo, do formulário à conversa</h2>
+        <div class="steps">
+          <div class="card">
+            <div class="step-number">1</div>
+            <div class="card-title">Você preenche o formulário</div>
+            <p class="muted">
+              Responde perguntas sobre rotina de atendimento, faturamento médio, modelo atual e desafios que sente hoje.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">2</div>
+            <div class="card-title">Análise de perfil e agenda</div>
+            <p class="muted">
+              O time verifica se o diagnóstico faz sentido para o seu momento e se há disponibilidade de horário.
+              Nem todo formulário é aprovado, e isso é intencional para proteger a qualidade da entrega.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">3</div>
+            <div class="card-title">Reunião 1:1 por vídeo (~45 min)</div>
+            <p class="muted">
+              Você conversa com um especialista em negócios para nutricionistas, que conduz o diagnóstico do seu consultório.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">4</div>
+            <div class="card-title">Devolutiva e próximos passos</div>
+            <p class="muted">
+              Ao final, você recebe a leitura dos principais gargalos e prioridades. Se fizer sentido, conhece as opções
+              dentro da Escola de Negócios. Se não fizer sentido, sai com mais clareza para decidir o que fazer a partir dali.
+            </p>
+          </div>
+        </div>
+        <p class="muted" style="margin-top: 12px;">
+          O diagnóstico é gratuito, mas sempre passa por análise de perfil e de agenda.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dobra 7 – O que você leva -->
+    <section class="section">
+      <div class="page-wrapper">
+        <h2>O que você leva dessa reunião</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-title">Leitura externa do negócio</div>
+            <p class="muted">
+              Uma visão de fora, profissional, sobre o seu consultório, sem o peso da rotina do dia a dia.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-title">Gargalos mapeados</div>
+            <p class="muted">
+              Entendimento dos pontos que mais limitam hoje o crescimento, no modelo, na agenda e nas ofertas.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-title">Prioridades claras</div>
+            <p class="muted">
+              Uma lista curta do que precisa ser trabalhado primeiro, para evitar se perder em muitas frentes ao mesmo tempo.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-title">Visão de próximos passos possíveis</div>
+            <p class="muted">
+              Entendimento se faz sentido seguir com a Nutrição Sem Fronteiras em uma jornada estruturada
+              ou se é melhor outro caminho neste momento.
+            </p>
+          </div>
+        </div>
+        <p class="muted" style="margin-top: 16px;">
+          Não há promessas de resultado clínico nem de faturamento em prazo específico.
+          O compromisso é com clareza, estrutura de decisão e um olhar mais técnico para o seu negócio.
+        </p>
+      </div>
+    </section>
+
+    <!-- Dobra 8 – Prova social -->
+    <section class="section">
+      <div class="page-wrapper section--alt">
+        <h2>O que outras nutricionistas relatam depois do diagnóstico</h2>
+        <p>
+          Mais de <strong>1600 nutricionistas</strong> já passaram pela jornada de negócios da Nutrição Sem Fronteiras.
+          Nos relatos, alguns padrões aparecem:
+        </p>
+        <ul class="bullet-list">
+          <li>Muitas nutris dizem que, pela primeira vez, conseguiram ver o consultório como negócio, não só como agenda.</li>
+          <li>Outras destacam que o diagnóstico ajudou a organizar prioridades e reduzir testes soltos a cada mês.</li>
+          <li>
+            Entre quem decidiu seguir com a escola, a percepção é de ter um método para implementar, e não apenas mais tarefas.
+          </li>
+        </ul>
+
+        <div class="cards-grid" style="margin-top: 16px;">
+          <div class="card">
+            <div class="card-title">“Eu não enxergava que o modelo era o problema”</div>
+            <p class="muted">
+              Nutri que atendia em consultas avulsas, com agenda cheia e pouco lucro, relata que o diagnóstico
+              ajudou a entender onde o modelo travava e o que mudar primeiro.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-title">“Sai da call com 3 prioridades claras”</div>
+            <p class="muted">
+              Em vez de sair com mais ideias, saiu com uma lista curta de prioridades para os próximos meses,
+              o que reduziu a sensação de estar sempre apagando incêndio.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-title">“Ficou claro se fazia sentido entrar na Escola”</div>
+            <p class="muted">
+              O diagnóstico mostrou que fazia sentido entrar em um programa da Escola. A decisão veio com mais calma,
+              sabendo o que esperar da jornada.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dobra 9 – FAQ + CTA final -->
+    <section class="section" id="formulario">
+      <div class="page-wrapper">
+        <h2>Perguntas frequentes antes de pedir seu diagnóstico</h2>
+        <div class="cards-grid">
+          <div>
+            <details open>
+              <summary>O diagnóstico é realmente gratuito?</summary>
+              <p class="muted">
+                Sim. O diagnóstico não tem custo para a nutricionista. A única condição é passar pela análise de perfil
+                e pela disponibilidade de agenda. Não há cobrança automática vinculada à reunião.
+              </p>
+            </details>
+            <details>
+              <summary>Isso é só uma call de vendas?</summary>
+              <p class="muted">
+                Não. A maior parte da reunião é dedicada a entender seu cenário e mapear gargalos.
+                Ao final, se houver encaixe, o time apresenta opções da Escola de Negócios. A decisão de seguir ou não é sua.
+              </p>
+            </details>
+            <details>
+              <summary>Preciso já faturar um valor mínimo para participar?</summary>
+              <p class="muted">
+                Sim. O diagnóstico é pensado para quem já tem volume mínimo de atendimentos e faturamento mensal.
+                Isso garante que a análise seja útil e aplicada à sua realidade. O patamar exato pode ser ajustado pelo time ao longo do tempo.
+              </p>
+            </details>
+          </div>
+          <div>
+            <details>
+              <summary>E se eu não for aprovada para o diagnóstico?</summary>
+              <p class="muted">
+                Você será informada com transparência. Quando não é o momento certo, o time pode indicar
+                outros conteúdos e caminhos mais adequados.
+              </p>
+            </details>
+            <details>
+              <summary>Existe algum contrato ou compromisso se eu marcar?</summary>
+              <p class="muted">
+                Não há contrato de longo prazo vinculado ao diagnóstico. O compromisso é com o horário marcado
+                e com a entrega da sessão. Qualquer decisão de continuidade acontece depois, com todas as informações na mesa.
+              </p>
+            </details>
+            <details>
+              <summary>O que acontece depois do diagnóstico?</summary>
+              <p class="muted">
+                Você sai com um retrato mais organizado do consultório e das prioridades.
+                Se fizer sentido, conhece a jornada com a Escola de Negócios, incluindo o método Check-in.
+                Se não fizer sentido, usa o diagnóstico como base para suas próprias decisões.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <hr style="margin: 32px 0; border: none; border-top: 1px solid var(--border);" />
+
+        <div class="layout-two-cols">
+          <div>
+            <h2>Se este é o seu momento, o próximo passo é o Diagnóstico</h2>
+            <p>
+              Se você já atende com frequência, sente que o consultório está travado e quer organizar o negócio
+              para crescer com mais equilíbrio, o próximo passo é simples:
+            </p>
+            <ul class="bullet-list bullet-list--check">
+              <li>Já tem experiência prática em consultório.</li>
+              <li>Fatura a partir de um patamar mínimo mensal.</li>
+              <li>Tem agenda cheia ou próxima disso, mas sem previsibilidade.</li>
+              <li>Quer clareza e um caminho estruturado, não só mais tarefas.</li>
+            </ul>
+            <div class="btn-row" style="margin-top:16px;">
+              <!-- Substituir o href pelo link real do formulário / Typebot -->
+              <a href="https://seu-link-de-formulario-aqui" class="btn-primary">Pedir diagnóstico</a>
+              <span class="tagline">Sua solicitação passa por análise de perfil e de agenda.</span>
+            </div>
+          </div>
+          <div>
+            <div class="section--alt">
+              <h3>Resumo do que vai acontecer</h3>
+              <ul class="bullet-list">
+                <li>Você preenche um formulário com informações do seu consultório.</li>
+                <li>A equipe avalia se o diagnóstico faz sentido para o seu momento.</li>
+                <li>Se aprovado(a), você agenda uma reunião 1:1 por vídeo (~45 min).</li>
+                <li>Ao final, sai com gargalos mapeados e prioridades para o negócio.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page-wrapper">
+      <p class="tagline">
+        Nutrição Sem Fronteiras — Escola de Negócios para nutricionistas.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
